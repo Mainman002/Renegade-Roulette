@@ -21,7 +21,7 @@ This project is open source and released under the [GPL-3.0 License](LICENSE).
 ---
 
 ## 📷 Screenshots
-![Splash Screen](Images/Porting/ME_SplashScreen_01.png)  
+![Splash Screen](Images/Porting/ME_SplashScreen.png)  
 ![Main UI](Images/Porting/App_Preview.png)  
 
 ---
