@@ -1,0 +1,84 @@
+[gd_scene load_steps=5 format=3 uid="uid://dykucessg0vjd"]
+
+[ext_resource type="Script" uid="uid://ciqquhpog68al" path="res://Scenes/Scripts/Delay_Scene_Change.gd" id="1_tmjte"]
+[ext_resource type="Texture2D" uid="uid://dlfpuapyua03w" path="res://Images/Backgrounds/ME_Gradient_BG.png" id="2_r0muc"]
+[ext_resource type="FontFile" uid="uid://3betcqq6vjih" path="res://Fonts/Verdana/Verdana.ttf" id="5_enbpo"]
+[ext_resource type="FontFile" uid="uid://b5b63g8drpi0m" path="res://Fonts/Verdana/Verdana-Bold.ttf" id="6_y8c1j"]
+
+[node name="Disclaimer" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_lock_ = true
+
+[node name="Delay_Scene_Change" type="Node" parent="."]
+script = ExtResource("1_tmjte")
+next_scene = "ME"
+delay_time = 11.0
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Info_PC" type="PanelContainer" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background_TB3" type="TextureRect" parent="Info_PC"]
+visible = false
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("2_r0muc")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MC" type="MarginContainer" parent="Info_PC"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_right = 16
+
+[node name="VB" type="VBoxContainer" parent="Info_PC/MC"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Label" type="RichTextLabel" parent="Info_PC/MC/VB"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("5_enbpo")
+theme_override_fonts/italics_font = ExtResource("5_enbpo")
+theme_override_fonts/bold_italics_font = ExtResource("6_y8c1j")
+theme_override_fonts/bold_font = ExtResource("6_y8c1j")
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 20
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "[center][b]Disclaimer[/b][/center]
+
+This is a [b]fan-made application[/b] created as a companion tool for players.  
+It is [color=red]not affiliated with, endorsed, or sponsored[/color] by any official parties.  
+
+Mass Effect™ and related assets are the property of:  
+- [b]BioWare™[/b]  
+- [b]Electronic Arts Inc. (EA™)[/b]  
+- [b]Microsoft Corporation[/b]  
+
+All trademarks, logos, and copyrights belong to their respective owners.  
+This app is provided for [i]informational and entertainment purposes only[/i]."
+fit_content = true

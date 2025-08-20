@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://c8ieefnk42j3t"
+path="res://.godot/imported/SW_04_bitmask.png-3ba370c9e433920c765be825bc98ed9b.res"
+
+[deps]
+
+source_file="res://Images/Selection_Wheel/Buttons/SW_04_bitmask.png"
+dest_files=["res://.godot/imported/SW_04_bitmask.png-3ba370c9e433920c765be825bc98ed9b.res"]
+
+[params]
+
+create_from=0
+threshold=0.5

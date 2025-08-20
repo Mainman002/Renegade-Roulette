@@ -1,0 +1,762 @@
+[gd_scene load_steps=53 format=3 uid="uid://tuolaw80lun1"]
+
+[ext_resource type="FontFile" uid="uid://3betcqq6vjih" path="res://Fonts/Verdana/Verdana.ttf" id="1_qp5x4"]
+[ext_resource type="Texture2D" uid="uid://cyn68jfil534g" path="res://Images/Backgrounds/ME_Aliance_BG.png" id="1_sarqp"]
+[ext_resource type="Texture2D" uid="uid://c6utipaihxxa5" path="res://Images/Selection_Wheel/SW_00_Waiting.png" id="2_2v3d8"]
+[ext_resource type="Texture2D" uid="uid://vmw850mdcfwy" path="res://Images/Backgrounds/ME_Aliance_Logo.png" id="2_c6gks"]
+[ext_resource type="Texture2D" uid="uid://dlfpuapyua03w" path="res://Images/Backgrounds/ME_Gradient_BG.png" id="2_wmunn"]
+[ext_resource type="Script" uid="uid://chd40wj1d5wla" path="res://Scripts/Mass_Effect_Wheel/ME_Preview_TR.gd" id="3_5c5oo"]
+[ext_resource type="Texture2D" uid="uid://cwy6gwvckp1ha" path="res://Images/Selection_Wheel/Buttons/SW_01_normal.png" id="3_75lmk"]
+[ext_resource type="FontFile" uid="uid://b5b63g8drpi0m" path="res://Fonts/Verdana/Verdana-Bold.ttf" id="3_n64to"]
+[ext_resource type="Texture2D" uid="uid://b0mmcnagt36fi" path="res://Images/Selection_Wheel/SW_Selection_01.png" id="4_2v3d8"]
+[ext_resource type="StyleBox" uid="uid://bnwaopgmnvpds" path="res://Themes/Buttons/Button_Normal.stylebox" id="4_llldx"]
+[ext_resource type="Texture2D" uid="uid://cylm1taijdpl5" path="res://Images/Selection_Wheel/SW_Selection_02.png" id="5_3qih3"]
+[ext_resource type="StyleBox" uid="uid://dv1mpthn3umiv" path="res://Themes/Buttons/Button_Disabled.stylebox" id="5_6pvxi"]
+[ext_resource type="Texture2D" uid="uid://dbnvxspdhnxak" path="res://Images/Icons/Quit.png" id="5_6ya7o"]
+[ext_resource type="Texture2D" uid="uid://e57mtf4p0pv1" path="res://Images/Icons/Question_Mark.png" id="5_eewbr"]
+[ext_resource type="Texture2D" uid="uid://rayhewfcgnfy" path="res://Images/Selection_Wheel/Buttons/SW_01_hover.png" id="5_h7xfi"]
+[ext_resource type="Texture2D" uid="uid://nrlueolx31b8" path="res://Images/Selection_Wheel/Buttons/SW_02_normal.png" id="5_t8b5g"]
+[ext_resource type="BitMap" uid="uid://bb42g6pm7swkf" path="res://Images/Selection_Wheel/Buttons/SW_01_bitmask.png" id="5_t8q1y"]
+[ext_resource type="Texture2D" uid="uid://dfr3b3vuqe8bn" path="res://Images/Icons/Settings_Icon.png" id="6_6ya7o"]
+[ext_resource type="Texture2D" uid="uid://ca2pm2mptden8" path="res://Images/Selection_Wheel/SW_Selection_03.png" id="6_eewbr"]
+[ext_resource type="Texture2D" uid="uid://dnw6nwcci5w52" path="res://Images/Selection_Wheel/Buttons/SW_03_normal.png" id="6_n8t3l"]
+[ext_resource type="Script" uid="uid://5xqa10wneqar" path="res://Scripts/Buttons/Modules/Show_Panel.gd" id="6_wb84n"]
+[ext_resource type="Texture2D" uid="uid://dr6f7ogu7tn81" path="res://Images/Selection_Wheel/Buttons/SW_04_normal.png" id="7_0cdjg"]
+[ext_resource type="Texture2D" uid="uid://wgpflxaqt0r3" path="res://Images/Selection_Wheel/SW_Selection_04.png" id="7_6ya7o"]
+[ext_resource type="Script" uid="uid://c7l75b4cj1w75" path="res://Scripts/Mass_Effect_Wheel/ME_Item_TB.gd" id="8_07yne"]
+[ext_resource type="Texture2D" uid="uid://bqdrlp3qs4in3" path="res://Images/Selection_Wheel/Buttons/SW_02_hover.png" id="8_26srt"]
+[ext_resource type="Texture2D" uid="uid://c6bsl3f1i6krl" path="res://Images/Selection_Wheel/Buttons/SW_05_normal.png" id="8_fqgay"]
+[ext_resource type="BitMap" uid="uid://bvrvo6mx1jjwf" path="res://Images/Selection_Wheel/Buttons/SW_02_bitmask.png" id="8_h7xfi"]
+[ext_resource type="Texture2D" uid="uid://bguqudri5xo0w" path="res://Images/Selection_Wheel/SW_Selection_05.png" id="8_xe50h"]
+[ext_resource type="Texture2D" uid="uid://ddn434hmadmjg" path="res://Images/Selection_Wheel/Buttons/SW_06_normal.png" id="9_r87jg"]
+[ext_resource type="Texture2D" uid="uid://d1dcqvqmdxrl6" path="res://Images/Selection_Wheel/SW_Selection_06.png" id="9_wb84n"]
+[ext_resource type="BitMap" uid="uid://bjvbmkdb6h4fj" path="res://Images/Selection_Wheel/Buttons/SW_03_bitmask.png" id="11_26srt"]
+[ext_resource type="Texture2D" uid="uid://du0ay56t452qh" path="res://Images/Selection_Wheel/Buttons/SW_03_hover.png" id="12_e2cje"]
+[ext_resource type="BitMap" uid="uid://c8ieefnk42j3t" path="res://Images/Selection_Wheel/Buttons/SW_04_bitmask.png" id="14_tedp6"]
+[ext_resource type="Texture2D" uid="uid://ddnjaptpnmlgx" path="res://Images/Selection_Wheel/Buttons/SW_04_hover.png" id="16_5c5oo"]
+[ext_resource type="BitMap" uid="uid://wnqtdo424la0" path="res://Images/Selection_Wheel/Buttons/SW_05_bitmask.png" id="17_n2r50"]
+[ext_resource type="Texture2D" uid="uid://cv6eca47iqdi2" path="res://Images/Selection_Wheel/Buttons/SW_05_hover.png" id="20_07yne"]
+[ext_resource type="BitMap" uid="uid://dh68fj7jeevxl" path="res://Images/Selection_Wheel/Buttons/SW_06_bitmask.png" id="20_st6r1"]
+[ext_resource type="Texture2D" uid="uid://d0sxnlwi37c85" path="res://Images/Selection_Wheel/Buttons/SW_06_hover.png" id="24_0ibl5"]
+[ext_resource type="Texture2D" uid="uid://c5ox6kyfjkt8s" path="res://Images/Sliders/Slider_01/ME_Slider_BG.png" id="33_ylrjy"]
+[ext_resource type="Texture2D" uid="uid://3e5ynsnjnnbs" path="res://Images/Sliders/Slider_01/ME_Slider_Graber.png" id="34_2v3d8"]
+[ext_resource type="Texture2D" uid="uid://hj14xqxarv6f" path="res://Images/Sliders/Slider_01/ME_Slider_Tick.png" id="34_3qih3"]
+[ext_resource type="Script" uid="uid://c3y0ormegt10r" path="res://Scripts/Mass_Effect_Wheel/Weight_HS.gd" id="35_3qih3"]
+[ext_resource type="Script" uid="uid://c6yj6ciff7gx1" path="res://Scripts/Mass_Effect_Wheel/Randomize_B.gd" id="39_2v3d8"]
+[ext_resource type="Script" uid="uid://ci2aiab2s5rs1" path="res://Scripts/Buttons/Close_App.gd" id="45_2pvqi"]
+
+[sub_resource type="Gradient" id="Gradient_0ibl5"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.561747, 1)
+colors = PackedColorArray(0.0288342, 0.0729842, 0.140293, 1, 0.0310621, 0.045468, 0.104114, 1, 0.224053, 0.321274, 0.442769, 0.637817)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sarqp"]
+gradient = SubResource("Gradient_0ibl5")
+width = 360
+height = 640
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wb84n"]
+texture = ExtResource("33_ylrjy")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6ya7o"]
+texture = ExtResource("33_ylrjy")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eewbr"]
+texture = ExtResource("34_3qih3")
+texture_margin_left = 2.0
+texture_margin_top = 5.0
+texture_margin_right = 2.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2v3d8"]
+texture = ExtResource("33_ylrjy")
+texture_margin_left = 32.0
+texture_margin_top = 25.0
+texture_margin_right = 32.0
+texture_margin_bottom = 25.0
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3qih3"]
+texture = ExtResource("34_2v3d8")
+texture_margin_left = 16.0
+texture_margin_top = 25.0
+texture_margin_right = 16.0
+texture_margin_bottom = 25.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xe50h"]
+texture = ExtResource("33_ylrjy")
+texture_margin_left = 16.0
+texture_margin_top = 25.0
+texture_margin_right = 16.0
+texture_margin_bottom = 25.0
+
+[node name="Mass_Effect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="PC" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Gradient_TR" type="TextureRect" parent="PC"]
+visible = false
+layout_mode = 2
+texture = SubResource("GradientTexture2D_sarqp")
+expand_mode = 1
+
+[node name="Background_TB" type="TextureRect" parent="PC"]
+visible = false
+layout_mode = 2
+texture = ExtResource("1_sarqp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Background_TB2" type="TextureRect" parent="PC"]
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("2_wmunn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Logo_TB" type="TextureRect" parent="PC"]
+visible = false
+modulate = Color(1, 1, 1, 0.658824)
+custom_minimum_size = Vector2(700, 700)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_c6gks")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MC" type="MarginContainer" parent="PC"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 90
+
+[node name="VB" type="VBoxContainer" parent="PC/MC"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="Header_PC" type="PanelContainer" parent="PC/MC/VB"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wb84n")
+
+[node name="HB" type="HBoxContainer" parent="PC/MC/VB/Header_PC"]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 2
+
+[node name="Quit" type="Button" parent="PC/MC/VB/Header_PC/HB"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+icon = ExtResource("5_6ya7o")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Show_Panel" type="Node" parent="PC/MC/VB/Header_PC/HB/Quit" node_paths=PackedStringArray("panel_node")]
+script = ExtResource("6_wb84n")
+panel_node = NodePath("../../../../../../../Quit_PC")
+
+[node name="HSeparator" type="HSeparator" parent="PC/MC/VB/Header_PC/HB"]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Info" type="Button" parent="PC/MC/VB/Header_PC/HB"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+icon = ExtResource("5_eewbr")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Show_Panel" type="Node" parent="PC/MC/VB/Header_PC/HB/Info" node_paths=PackedStringArray("panel_node")]
+script = ExtResource("6_wb84n")
+panel_node = NodePath("../../../../../../../Info_PC")
+
+[node name="Settings" type="Button" parent="PC/MC/VB/Header_PC/HB"]
+visible = false
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+icon = ExtResource("6_6ya7o")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Show_Panel" type="Node" parent="PC/MC/VB/Header_PC/HB/Settings" node_paths=PackedStringArray("panel_node")]
+script = ExtResource("6_wb84n")
+panel_node = NodePath("../../../../../../../Settings_PC")
+
+[node name="SC" type="ScrollContainer" parent="PC/MC/VB"]
+visible = false
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_6ya7o")
+theme_override_styles/focus = SubResource("StyleBoxTexture_eewbr")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="Label" type="RichTextLabel" parent="PC/MC/VB/SC"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("1_qp5x4")
+theme_override_fonts/bold_font = ExtResource("3_n64to")
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+text = "Bottom wheel limits randomized results, shuffle slider helps reduce duplicated events. Click the \"Randomize\" button when ready"
+fit_content = true
+
+[node name="GC" type="GridContainer" parent="PC/MC/VB"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+
+[node name="Preview_TR" type="TextureRect" parent="PC/MC/VB/GC"]
+custom_minimum_size = Vector2(300, 300)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+texture = ExtResource("2_2v3d8")
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("3_5c5oo")
+preview_textures = [ExtResource("2_2v3d8"), ExtResource("4_2v3d8"), ExtResource("5_3qih3"), ExtResource("6_eewbr"), ExtResource("7_6ya7o"), ExtResource("8_xe50h"), ExtResource("9_wb84n")]
+
+[node name="GC" type="ColorRect" parent="PC/MC/VB/GC"]
+show_behind_parent = true
+custom_minimum_size = Vector2(300, 300)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="01" type="TextureButton" parent="PC/MC/VB/GC/GC" node_paths=PackedStringArray("preview_node")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("3_75lmk")
+texture_pressed = ExtResource("5_h7xfi")
+texture_click_mask = ExtResource("5_t8q1y")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_07yne")
+preview_node = NodePath("../../Preview_TR")
+
+[node name="02" type="TextureButton" parent="PC/MC/VB/GC/GC" node_paths=PackedStringArray("preview_node")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("5_t8b5g")
+texture_pressed = ExtResource("8_26srt")
+texture_click_mask = ExtResource("8_h7xfi")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_07yne")
+preview_node = NodePath("../../Preview_TR")
+item = "2"
+
+[node name="03" type="TextureButton" parent="PC/MC/VB/GC/GC" node_paths=PackedStringArray("preview_node")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("6_n8t3l")
+texture_pressed = ExtResource("12_e2cje")
+texture_click_mask = ExtResource("11_26srt")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_07yne")
+preview_node = NodePath("../../Preview_TR")
+item = "3"
+
+[node name="04" type="TextureButton" parent="PC/MC/VB/GC/GC" node_paths=PackedStringArray("preview_node")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("7_0cdjg")
+texture_pressed = ExtResource("16_5c5oo")
+texture_click_mask = ExtResource("14_tedp6")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_07yne")
+preview_node = NodePath("../../Preview_TR")
+item = "4"
+
+[node name="05" type="TextureButton" parent="PC/MC/VB/GC/GC" node_paths=PackedStringArray("preview_node")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("8_fqgay")
+texture_pressed = ExtResource("20_07yne")
+texture_click_mask = ExtResource("17_n2r50")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_07yne")
+preview_node = NodePath("../../Preview_TR")
+item = "5"
+
+[node name="06" type="TextureButton" parent="PC/MC/VB/GC/GC" node_paths=PackedStringArray("preview_node")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+focus_mode = 0
+toggle_mode = true
+action_mode = 0
+texture_normal = ExtResource("9_r87jg")
+texture_pressed = ExtResource("24_0ibl5")
+texture_click_mask = ExtResource("20_st6r1")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("8_07yne")
+preview_node = NodePath("../../Preview_TR")
+item = "6"
+
+[node name="Weight" type="GridContainer" parent="PC/MC/VB"]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 16
+
+[node name="Value_Label" type="Label" parent="PC/MC/VB/Weight"]
+custom_minimum_size = Vector2(160, 0)
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_qp5x4")
+theme_override_font_sizes/font_size = 24
+text = "Shuffle: 0.25"
+vertical_alignment = 1
+
+[node name="Weight_HSlider" type="HSlider" parent="PC/MC/VB/Weight" node_paths=PackedStringArray("value_label", "preview_texture")]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+focus_mode = 0
+theme_override_icons/grabber = ExtResource("34_2v3d8")
+theme_override_icons/grabber_highlight = ExtResource("34_2v3d8")
+theme_override_icons/grabber_disabled = ExtResource("34_2v3d8")
+theme_override_icons/tick = ExtResource("34_3qih3")
+theme_override_styles/slider = SubResource("StyleBoxTexture_2v3d8")
+theme_override_styles/grabber_area = SubResource("StyleBoxTexture_3qih3")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_3qih3")
+max_value = 1.0
+step = 0.05
+value = 0.25
+tick_count = 5
+ticks_on_borders = true
+script = ExtResource("35_3qih3")
+value_label = NodePath("../Value_Label")
+preview_texture = NodePath("../../GC/Preview_TR")
+
+[node name="MC" type="MarginContainer" parent="PC/MC/VB"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="Randomize_B" type="Button" parent="PC/MC/VB/MC" node_paths=PackedStringArray("texture_preview")]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_n64to")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/disabled = ExtResource("5_6pvxi")
+theme_override_styles/hover = ExtResource("4_llldx")
+theme_override_styles/pressed = ExtResource("4_llldx")
+theme_override_styles/normal = ExtResource("4_llldx")
+text = "Randomize"
+script = ExtResource("39_2v3d8")
+texture_preview = NodePath("../../GC/Preview_TR")
+
+[node name="Footer_PC" type="PanelContainer" parent="PC/MC/VB"]
+visible = false
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0.666667)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_xe50h")
+
+[node name="VB" type="VBoxContainer" parent="PC/MC/VB/Footer_PC"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Info_PC" type="PanelContainer" parent="."]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background_TB3" type="TextureRect" parent="Info_PC"]
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("2_wmunn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MC" type="MarginContainer" parent="Info_PC"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 90
+
+[node name="VB" type="VBoxContainer" parent="Info_PC/MC"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="SC2" type="ScrollContainer" parent="Info_PC/MC/VB"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_6ya7o")
+theme_override_styles/focus = SubResource("StyleBoxTexture_eewbr")
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="Label" type="RichTextLabel" parent="Info_PC/MC/VB/SC2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_fonts/normal_font = ExtResource("1_qp5x4")
+theme_override_fonts/italics_font = ExtResource("1_qp5x4")
+theme_override_fonts/bold_italics_font = ExtResource("3_n64to")
+theme_override_fonts/bold_font = ExtResource("3_n64to")
+theme_override_font_sizes/bold_italics_font_size = 20
+theme_override_font_sizes/italics_font_size = 20
+theme_override_font_sizes/mono_font_size = 20
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "[center][b]How to Use[/b][/center]
+
+1. [b]Bottom Wheel[/b] – Adjust this to limit which dialogue options can be included in the random roll.
+
+2. [b]Shuffle Slider[/b] – Helps reduce repeated choices by mixing up the results more evenly. Slide higher to avoid duplicates, lower for a more natural random feel.
+
+3. [b]Randomize Button[/b] – Once you’ve set your preferences, click this to generate a new dialogue option.  
+
+Tip: Experiment with the wheel and slider together until the results feel right for your playstyle.
+
+[center][b]Credits & Disclaimer[/b][/center]
+
+This is a [b]fan-made application[/b] created as a companion tool for players.  
+It is [color=red]not affiliated with, endorsed, or sponsored[/color] by any official parties.  
+
+Mass Effect™ and related assets are the property of:  
+- [b]BioWare™[/b]  
+- [b]Electronic Arts Inc. (EA™)[/b]  
+- [b]Microsoft Corporation[/b]  
+
+All trademarks, logos, and copyrights belong to their respective owners.  
+This app is provided for [i]informational and entertainment purposes only[/i].
+
+[center][b]Attributions[/b][/center]
+
+[b]Verdana[/b] font: [b]© 2010 Microsoft Corporation.[/b] All Rights Reserved."
+fit_content = true
+scroll_active = false
+
+[node name="Close_MC" type="MarginContainer" parent="Info_PC/MC/VB"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="Close" type="Button" parent="Info_PC/MC/VB/Close_MC"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_n64to")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/disabled = ExtResource("5_6pvxi")
+theme_override_styles/hover = ExtResource("4_llldx")
+theme_override_styles/pressed = ExtResource("4_llldx")
+theme_override_styles/normal = ExtResource("4_llldx")
+text = "Close"
+
+[node name="Show_Panel" type="Node" parent="Info_PC/MC/VB/Close_MC/Close" node_paths=PackedStringArray("panel_node")]
+script = ExtResource("6_wb84n")
+panel_node = NodePath("../../../../..")
+
+[node name="Settings_PC" type="PanelContainer" parent="."]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background_TB3" type="TextureRect" parent="Settings_PC"]
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("2_wmunn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MC" type="MarginContainer" parent="Settings_PC"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 90
+
+[node name="VB" type="VBoxContainer" parent="Settings_PC/MC"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Settings_PC/MC/VB"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("1_qp5x4")
+theme_override_fonts/bold_font = ExtResource("3_n64to")
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "Settings"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Close_MC" type="MarginContainer" parent="Settings_PC/MC/VB"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="Close" type="Button" parent="Settings_PC/MC/VB/Close_MC"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_n64to")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/disabled = ExtResource("5_6pvxi")
+theme_override_styles/hover = ExtResource("4_llldx")
+theme_override_styles/pressed = ExtResource("4_llldx")
+theme_override_styles/normal = ExtResource("4_llldx")
+text = "Cancel"
+
+[node name="Show_Panel" type="Node" parent="Settings_PC/MC/VB/Close_MC/Close" node_paths=PackedStringArray("panel_node")]
+script = ExtResource("6_wb84n")
+panel_node = NodePath("../../../../..")
+
+[node name="Quit_PC" type="PanelContainer" parent="."]
+visible = false
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background_TB3" type="TextureRect" parent="Quit_PC"]
+layout_mode = 2
+mouse_filter = 0
+texture = ExtResource("2_wmunn")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MC" type="MarginContainer" parent="Quit_PC"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 90
+
+[node name="VB" type="VBoxContainer" parent="Quit_PC/MC"]
+layout_mode = 2
+theme_override_constants/separation = 80
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Quit_PC/MC/VB"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/normal_font = ExtResource("1_qp5x4")
+theme_override_fonts/bold_font = ExtResource("3_n64to")
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+text = "Are you sure you want to close the app?"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Quit_MC" type="MarginContainer" parent="Quit_PC/MC/VB"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="Quit" type="Button" parent="Quit_PC/MC/VB/Quit_MC"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_n64to")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/disabled = ExtResource("5_6pvxi")
+theme_override_styles/hover = ExtResource("4_llldx")
+theme_override_styles/pressed = ExtResource("4_llldx")
+theme_override_styles/normal = ExtResource("4_llldx")
+text = "Confirm"
+script = ExtResource("45_2pvqi")
+
+[node name="Cancel_MC" type="MarginContainer" parent="Quit_PC/MC/VB"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_right = 100
+
+[node name="Cancel" type="Button" parent="Quit_PC/MC/VB/Cancel_MC"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_n64to")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/disabled = ExtResource("5_6pvxi")
+theme_override_styles/hover = ExtResource("4_llldx")
+theme_override_styles/pressed = ExtResource("4_llldx")
+theme_override_styles/normal = ExtResource("4_llldx")
+text = "Cancel"
+
+[node name="Show_Panel" type="Node" parent="Quit_PC/MC/VB/Cancel_MC/Cancel" node_paths=PackedStringArray("panel_node")]
+script = ExtResource("6_wb84n")
+panel_node = NodePath("../../../../..")
