@@ -12,11 +12,11 @@ This project is open source and released under the [GPL-3.0 License](LICENSE).
 ---
 
 ## Features
-- **Dialogue Randomizer** – Shake up your Mass Effect choices with randomized responses.  
-- **Shuffle Slider** – Reduce duplicate outcomes for a smoother experience.  
-- **Wheel Limiter** – Control the pool of possible choices.  
-- **Clean Sci-Fi UI** – Inspired by the look and feel of the Mass Effect universe.  
-- **Optimized for Android** – Lightweight, responsive, and easy to use.  
+- **Dialogue Randomizer**: Shake up your Mass Effect choices with randomized responses.  
+- **Shuffle Slider**: Reduce duplicate outcomes for a smoother experience.  
+- **Wheel Limiter**: Control the pool of possible choices.  
+- **Clean Sci-Fi UI**: Inspired by the look and feel of the Mass Effect universe.  
+- **Optimized for Android**: Lightweight, responsive, and easy to use.  
 
 ---
  
