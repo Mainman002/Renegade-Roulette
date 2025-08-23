@@ -20,7 +20,7 @@ This project is open source and released under the [GPL-3.0 License](LICENSE).
 
 ---
  
-## Notes
+## Disclaimer
 Although this app does use AI, it's mostly small edits of my own code & artwork cleaned up using ChatGPT. I'd say around 97% of the work was mine with only 3% being AI cleanup. Artwork generated was only the app icon based on my image edit of the official Mass Effect artwork & technically I made a version similar before the generation but it's close to how I made it so meh I used it Lol
 
 ---
